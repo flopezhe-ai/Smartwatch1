@@ -1,0 +1,104 @@
+h1{
+    text-align: center;
+    border-bottom: 2px solid gray;
+    font-size: 40px;
+}
+h2{
+ text-align: center;
+}
+h3{
+    text-align: left;
+    font-size: 20px;
+}
+.Primera{
+    text-align: center;
+    font-size: 18px;
+}
+.imagenw{
+  width: 300px;          
+  height: auto;        
+  border-radius: 15px;   
+}
+.caja{
+  background-color: white;      
+  border: 1px solid white;       
+  border-radius: 15px;          
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;            
+  box-shadow: 0 4px 10px gray; 
+}
+header {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.nav {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+     -webkit-text-fill-color: black;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+.menu a {
+  display: inline-block;        
+  text-decoration: none;
+  color: black;
+  font-size: 1.1em;
+  font-weight: 500;
+  padding: 10px 20px;
+  background-color: rgb(234, 232, 232);
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transform-origin: center; 
+}
+
+
+.menu a:hover {
+  transform: scale(1.15);        
+  box-shadow: 0 4px 10px gray; 
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: black;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    -webkit-text-fill-color: aliceblue;
+}
+.evolucion{
+    text-align: center;
+    margin-top: 30px;     /* margen arriba */
+    margin-right: 150px;   /* margen derecha */
+    margin-bottom: 30px;  /* margen abajo */
+    margin-left: 150px;
+}
+.urls{
+    text-align: center;
+}
+.contacto {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  margin: 40px auto;
+  max-width: 500px;
+}
+.info{
+   
+    margin-top: 30px;     
+    margin-right: 150px;  
+    margin-bottom: 30px; 
+    margin-left: 150px;
+}
